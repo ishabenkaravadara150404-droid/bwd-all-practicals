@@ -1,0 +1,36 @@
+animation.css
+100%
+.box {
+    width: 700px;
+    height: 500px;
+    background-color: #3498db;
+    margin-top: 300px;
+    align-items: center;
+    background-color: rgb(209, 158, 96);
+    animation-duration: 3s;
+        
+    animation: squareToCircle 3s ease-in-out infinite alternate;
+  }
+  
+  @keyframes squareToCircle {
+    20% {
+      border-radius: 30%;
+      background-color: #0894f1;
+      transform: rotate(360deg);
+    }
+    50% {
+      border-radius: 100%;
+      background-color: #08fb65;
+      transform: rotate(5deg);
+    }
+    90% {
+      border-radius: 95%;
+      background-color: #ee240d;
+      transform: rotate(300deg);
+    }
+  }
+
+  #h{
+    align-items: center;
+  }
+Displaying animation.css.

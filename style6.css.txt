@@ -1,0 +1,17 @@
+style6.css
+100%
+body{
+    border: 3px solid;
+    display: flow-root;
+}
+#img1{
+    float: left ;
+    margin-left: 15px;
+    border: 10px solid;
+}
+#img2{
+    float: left;
+    margin-left: 15px;
+    border: 10px solid;
+}
+Displaying style6.css.

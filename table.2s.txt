@@ -1,0 +1,40 @@
+table2.html
+100%
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Table with Rowspan</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 300px;
+            height: 300px;
+            text-align: center;
+        }
+        td {
+            border: 2px solid black;
+            border-collapse: collapse;
+            padding: 20px 40px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <table>
+        <tr>
+            <td rowspan="3">rowspan=3</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+        </tr>
+    </table>
+
+</body>
+</html>
+Displaying table2.html.

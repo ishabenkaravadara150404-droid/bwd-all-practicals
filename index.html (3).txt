@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript DOM Examples</title>
+</head>
+<body>
+
+    <!-- 1. Change paragraph color -->
+    <p id="title">Welcome to JavaScript</p>
+    <button onclick="changeColor()">Change Color</button>
+
+    <hr>
+
+    <!-- 2. Display current date and time -->
+    <p id="date">Current date and time will appear here.</p>
+    <button onclick="showDate()">Show Date and Time</button>
+
+    <hr>
+
+    <!-- 3. Add two numbers -->
+    <h3>Add Two Numbers</h3>
+    <input type="number" id="num1" placeholder="Enter first number">
+    <input type="number" id="num2" placeholder="Enter second number">
+    <button onclick="addNumbers()">Add</button>
+    <p id="sum">Sum will appear here.</p>
+
+    <hr>
+
+    <div id="box"
+         style="width:200px; height:100px; background-color:lightgray;">
+        Color Box
+    </div>
+    <br>
+    <button onclick="changeBoxColor()">Change Box Color</button>
+
+    <script>
+        function changeColor() {
+            document.getElementById("title").style.color = "red";
+        }
+
+        function showDate() {
+            document.getElementById("date").innerHTML =
+                new Date().toLocaleString();
+        }
+
+        function addNumbers() {
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+
+            document.getElementById("sum").innerHTML =
+                "Sum = " + (a + b);
+        }
+
+        function changeBoxColor() {
+            document.getElementById("box").style.backgroundColor = "lightblue";
+        }
+    </script>
+
+</body>
+</html>

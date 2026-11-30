@@ -1,0 +1,29 @@
+table.design.html
+100%
+<!DOCTYPE html>
+
+<head>
+    <body> 
+        <table border="1" weight="300" height="120"> 
+           
+            <tr> 
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr> 
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr> 
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+          
+          
+        </table>
+    </body>
+</head>
+Displaying table.design.html.
